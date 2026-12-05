@@ -193,8 +193,8 @@
 		scroll_encoder: scroll_encoder {
 			compatible = "zmk,behavior-sensor-rotate";
 			#sensor-binding-cells = <0>;
-			// At 125 units/s, the first 8 ms tick emits one wheel unit.
-			bindings = <&encoder_wheel MOVE_Y(125)>, <&encoder_wheel MOVE_Y(-125)>;
+			// At 1000 units/s, the first 8 ms tick emits eight wheel units.
+			bindings = <&encoder_wheel MOVE_Y(-1000)>, <&encoder_wheel MOVE_Y(1000)>;
 			tap-ms = <14>;
 		};
 	};
